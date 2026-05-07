@@ -1,4 +1,4 @@
-baseURL = "https://example.org/"
+baseURL = "https://mitdog01.github.io/"
 languageCode = "ko-KR"
 title = "My Knowledge Archive"
 theme = "blowfish"
