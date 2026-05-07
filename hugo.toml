@@ -1,6 +1,6 @@
 baseURL = "https://mitdog01.github.io/"
 languageCode = "ko-KR"
-title = "My Knowledge Archive"
+title = "OYS-Disk"
 theme = "blowfish"
 
 enableRobotsTXT = true
