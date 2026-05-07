@@ -1,0 +1,55 @@
+baseURL = "https://example.org/"
+languageCode = "ko-KR"
+title = "My Knowledge Archive"
+theme = "blowfish"
+
+enableRobotsTXT = true
+summaryLength = 0
+
+[params]
+  defaultAppearance = "dark"
+  autoSwitchAppearance = true
+
+  enableSearch = true
+  enableCodeCopy = true
+
+  mainSections = ["posts", "notes", "journal", "projects"]
+
+[params.homepage]
+  layout = "profile"
+  showRecent = true
+  recentLimit = 8
+
+[params.author]
+  name = "Yun-seong Oh"
+  #image = "img/profile.png"
+  headline = "Research notes, knowledge archive, and journal"
+  bio = "Computer vision, graphics, 3D reconstruction, and digital human research notes."
+  links = [
+    { github = "https://github.com/mitdog01" }
+  ]
+
+[[menu.main]]
+  name = "Notes"
+  url = "/notes/"
+  weight = 10
+
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 20
+
+[[menu.main]]
+  name = "Journal"
+  url = "/journal/"
+  weight = 30
+
+[[menu.main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 40
+
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 50

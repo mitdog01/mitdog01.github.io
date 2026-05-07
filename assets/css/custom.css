@@ -1,0 +1,7 @@
+/* Expand reading/content width across list and single pages. */
+main #single_header,
+main .article-content,
+main footer.max-w-prose,
+main section.prose > div.max-w-prose {
+  max-width: 100%;
+}
